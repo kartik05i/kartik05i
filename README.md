@@ -13,7 +13,6 @@ AI/ML Intern (Infosys Springboard) • CSE (Data Science) Student • Aspiring M
 - 🌱 Currently learning **Data Structures & Algorithms, Machine Learning and Generative AI**
 - 💻 Solving DSA problems using **C++**
 - 🚀 Building Machine Learning Projects
-- 🎯 Goal: Become a Machine Learning Engineer
 
 ---
 
@@ -77,4 +76,3 @@ Machine Learning Internship Tasks
 
 ---
 
-⭐ *"Consistency beats intensity."*
